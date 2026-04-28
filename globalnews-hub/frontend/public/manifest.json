@@ -1,0 +1,16 @@
+{
+  "name": "GlobalNews Hub",
+  "short_name": "GNewsHub",
+  "description": "Real-time world news organized by continent and category",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
